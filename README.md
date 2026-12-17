@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./assets/project-hero.svg" width="100%" alt="Nutrimate-AI project banner">
+
+</div>
+
 # 🥗 NutriMate AI
 
 A simple, student-friendly nutrition assistant built with **CrewAI**, **Google Gemini** and **Streamlit**.
