@@ -1,0 +1,6 @@
+crewai[google-genai]
+streamlit
+requests
+python-dotenv
+pydantic>=2
+pytest
